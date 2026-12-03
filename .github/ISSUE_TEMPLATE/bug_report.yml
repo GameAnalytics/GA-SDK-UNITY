@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in the SDK does not work as documented.
+labels: [bug]
+body:
+  - type: input
+    id: sdk-version
+    attributes:
+      label: SDK version
+      placeholder: "8.3.1"
+    validations:
+      required: true
+  - type: input
+    id: platforms
+    attributes:
+      label: Platforms and OS versions
+      placeholder: "Android 14, iOS 17.5, Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: engine-version
+    attributes:
+      label: Unity version
+      placeholder: "Shown in Help > About Unity"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Turn on info logging, reproduce the problem and paste the log. Remove your game key and secret key first.
+      render: text
+    validations:
+      required: false
