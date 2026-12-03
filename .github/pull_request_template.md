@@ -1,17 +1,15 @@
-## Change
-
-<!-- The change type from playbooks/PLAYBOOK.md, such as "Add a function", and the playbook version at the top of that file. -->
-
-- Change type:
-- Playbook version:
-
 ## What and why
 
-## Done when
+<!-- What changed, and why. One change per pull request. -->
 
-<!-- Copy the "Done when" checklist from the change you followed and tick each item. -->
+## Verified
 
-- [ ]
+<!-- Tick what you checked. Add a line for each platform you built or ran. -->
+
+- [ ] Every platform the change touches builds
+- [ ] The docs and the sample are updated with the change
+- [ ] The tests are updated and pass, where the repository has them
+- [ ] No game keys, secret keys or signing material are included
 
 ## Commands run
 
