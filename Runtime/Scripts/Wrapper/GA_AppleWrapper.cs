@@ -171,6 +171,9 @@ namespace GameAnalyticsSDK.Wrapper
         [DllImport ("__Internal")]
         public static extern void enableHealthHardwareInfo(bool flag);
 
+        [DllImport ("__Internal", EntryPoint = "gameAnalyticsEnableAdvertisingIdTracking")]
+        public static extern void enableAdvertisingIdTracking(bool flag);
+
         private static void initialize(string gamekey, string gamesecret)
         {
             gaInitialize(gamekey, gamesecret, GameAnalytics.SettingsGA.NativeErrorReporting);

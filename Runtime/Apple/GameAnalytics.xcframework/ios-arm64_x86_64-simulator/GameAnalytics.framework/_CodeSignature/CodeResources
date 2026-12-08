@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/GameAnalytics.h</key>
 		<data>
-		PZKr5sGiM9ZhPvQvI1RIVZm0bxs=
+		fEuKjQOrqmq1/AtXdVtG7Iedt1w=
 		</data>
 		<key>Headers/GameAnalyticsWrapper.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7uNb6vZZBGZxZxKOPBksOAQgvKE=
+		J9+VIxDTzkIHO3Z++ysjIWvbb2U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -31,7 +31,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4+z0nYIsdwWSSrLKIRM39vbszemcE0Sj3x1qqROSDsU=
+			1qUCdFp9xUHXaMFlSbcCvkPp6fRGHQX7zLWvw2nQzEE=
 			</data>
 		</dict>
 		<key>Headers/GameAnalyticsWrapper.h</key>

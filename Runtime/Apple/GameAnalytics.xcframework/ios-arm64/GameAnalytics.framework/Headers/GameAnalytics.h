@@ -1852,6 +1852,22 @@ typedef enum GAAdError : NSInteger {
 /*!
  @method
 
+ @abstract Enable/disable advertising identifier (IDFA) tracking.
+ Enabled by default. When enabled, the SDK uses the IDFA whenever the app has App Tracking Transparency authorization, including authorization requested for another SDK such as an ad network.
+ When disabled, the SDK never reads the IDFA, sends an empty ios_idfa, removes the IDFA from events that are still queued, flags events as limited ad tracking and never sends requests to tracking.gameanalytics.com, regardless of the App Tracking Transparency status.
+ The setting is not persisted. Call it on every launch before initializing the SDK. If called after initialization it applies to all requests sent from then on.
+
+ @param flag
+ Enable or disable advertising identifier tracking.
+
+ @availability Available since 5.2.0
+
+ */
++ (void)setEnabledAdvertisingIdTracking:(BOOL)flag;
+
+/*!
+ @method
+
  @abstract Start a new session.
  - if sdk is initialized
  - if manual session handling is enabled

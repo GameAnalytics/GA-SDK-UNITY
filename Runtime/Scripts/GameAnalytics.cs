@@ -1170,10 +1170,19 @@ namespace GameAnalyticsSDK
 #endif
         }
 
+        /// <summary>
+        /// Enable or disable advertising identifier tracking (GAID on Android, IDFA on iOS and tvOS).
+        /// Enabled by default. The setting is not persisted: call it on every launch before GameAnalytics.Initialize().
+        /// On iOS and tvOS, when disabled the SDK never reads the IDFA, even if the app has App Tracking Transparency authorization.
+        /// (Android, iOS and tvOS ONLY)
+        /// </summary>
+        /// <param name="flag">should be enabled or not</param>
         public static void EnableAdvertisingIdTracking(bool flag)
         {
 #if UNITY_ANDROID && (!UNITY_EDITOR)
             GA_Wrapper.enableGAIDTracking(flag);
+#elif (UNITY_IOS || UNITY_TVOS) && (!UNITY_EDITOR)
+            GA_Wrapper.enableAdvertisingIdTracking(flag);
 #endif
         }
 
