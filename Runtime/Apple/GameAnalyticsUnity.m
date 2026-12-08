@@ -505,3 +505,7 @@ void enableMemoryHistogram(BOOL flag) {
 void enableHealthHardwareInfo(BOOL flag) {
     [GameAnalytics enableHealthHardwareInfo:flag];
 }
+
+void gameAnalyticsEnableAdvertisingIdTracking(BOOL flag) {
+    [GameAnalytics setEnabledAdvertisingIdTracking:flag];
+}

@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Releases before 8.1.0 use the legacy format and are kept unchanged below.
 
 <!--(CHANGELOG_TOP)-->
+## [8.4.0] - 2026-12-08
+
+### Added
+
+- iOS, tvOS: `GameAnalytics.EnableAdvertisingIdTracking(false)` now opts out of IDFA tracking (previously Android only). Call it before `GameAnalytics.Initialize()` on every launch
+
+### Changed
+
+- iOS/tvOS: native SDK updated to 5.2.0 (advertising identifier opt-out)
+- Android: native SDK updated to 7.2.2, fixes an out of bounds access in error events
+- Desktop (Windows/macOS/Linux): native C++ SDK updated to 5.4.4 (non-ASCII storage paths, more reliable Windows CPU and OS version detection)
+- WebGL: JavaScript SDK updated to 5.1.0 (request timeout, fixes dropped events right after initialization and the missing session end event for short sessions)
+
 ## [8.3.1] - 2026-10-27
 
 ### Fixed
